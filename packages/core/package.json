@@ -15,8 +15,8 @@
     "build-ceps": "tsx scripts/build-ceps.ts"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.0.3",
+    "@vitest/coverage-v8": "^5.1.2",
     "tsx": "^4.23.15",
-    "@types/node": "^26.6.4"
+    "@types/node": "^26.6.11"
   }
 }
